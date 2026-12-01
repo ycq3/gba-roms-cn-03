@@ -2,9 +2,159 @@
  "part": 3,
  "repo": "gba-roms-cn-03",
  "totalParts": 8,
- "count": 161,
- "totalBytes": 916730261,
+ "count": 176,
+ "totalBytes": 1006540984,
  "games": [
+  {
+   "id": "warioware-twisted",
+   "title": "转转瓦力欧制造",
+   "file": "warioware-twisted-gba-2003.gba.zip",
+   "sortOrder": 4,
+   "sha256": "0c95ca3f8e532635fb9e1d945466bf2f1ba86ea45f6701f3d019bba33278ade0",
+   "size": 16777216,
+   "zipSize": 9631133,
+   "coverUrl": ""
+  },
+  {
+   "id": "castlevania-aria-of-sorrow",
+   "title": "恶魔城：晓月圆舞曲",
+   "file": "castlevania-aria-of-sorrow.zip",
+   "sortOrder": 9,
+   "sha256": "1e81aad46eeea02f7e18f512e593f77b232cfd8fcf11da949174434a37e3e703",
+   "size": 8388608,
+   "zipSize": 4322351,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110033-bbb8d6490dc2.webp"
+  },
+  {
+   "id": "pokemon-mystery-dungeon-red-rescue-team",
+   "title": "宝可梦不可思议的迷宫：赤之救助队",
+   "file": "pokemon-mystery-dungeon-red-rescue-team.zip",
+   "sortOrder": 12,
+   "sha256": "45fe7669aaa22130c67b9ee6659965a0f44945860b01d80ef14d8e0387b73f12",
+   "size": 33554432,
+   "zipSize": 11139060,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110127-da2dc6676fd1.webp"
+  },
+  {
+   "id": "gyakuten-saiban-3",
+   "title": "逆转裁判3",
+   "file": "gyakuten-saiban-3.zip",
+   "sortOrder": 82,
+   "sha256": "2cd4b2ae87757f960fd2fa5566352384a9dd91c4ace53891f1f23bad65bea75f",
+   "size": 10761500,
+   "zipSize": 7092087,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-114250-38e3f32127f5.jpg"
+  },
+  {
+   "id": "the-lord-of-the-rings-the-return-of-the-king",
+   "title": "指环王：王者归来",
+   "file": "the-lord-of-the-rings-the-return-of-the-king.zip",
+   "sortOrder": 91,
+   "sha256": "5bb3a9d7a98e6b58749a286a356a4d10bc0f259b001767bc7f9e7c8a723cc5fe",
+   "size": 17825792,
+   "zipSize": 13301754,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-114536-cd74e90bb4f2.jpg"
+  },
+  {
+   "id": "lufia-the-ruins-of-lore",
+   "title": "四狂神战记外传：沉默的遗迹",
+   "file": "lufia-the-ruins-of-lore.zip",
+   "sortOrder": 104,
+   "sha256": "5143098572d01e0d7defc13a687ec0dcdaf234f9103959ffd9a124d4fbd681c8",
+   "size": 8388608,
+   "zipSize": 4824680,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115210-f602454a4949.jpg"
+  },
+  {
+   "id": "castlevania-harmony-of-dissonance",
+   "title": "恶魔城：白夜协奏曲",
+   "file": "castlevania-harmony-of-dissonance.zip",
+   "sortOrder": 106,
+   "sha256": "2682bd4a46343cec3ad15ae8a4a8f4acc23164137f456f73c17259d55f1e42b3",
+   "size": 8388608,
+   "zipSize": 5220914,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115332-3e825d73f625.jpg"
+  },
+  {
+   "id": "momotarou-dentetsu-g",
+   "title": "桃太郎电铁 G：打造黄金卡组！",
+   "file": "momotarou-dentetsu-g.zip",
+   "sortOrder": 108,
+   "sha256": "aa7b44cec5b6b5f56ded7e502b2bdbcf45b35f758df6a34f87fe97ef47e9ca92",
+   "size": 16777216,
+   "zipSize": 5704981,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115434-ba1315ca89e9.jpg"
+  },
+  {
+   "id": "teenage-mutant-ninja-turtles-gba",
+   "title": "忍者神龟",
+   "file": "teenage-mutant-ninja-turtles-gba.zip",
+   "sortOrder": 112,
+   "sha256": "a85bafbfc00df7169e9146a2075838bf3c5243107dbad5aadb2144277e5efee1",
+   "size": 8388608,
+   "zipSize": 3816501,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115621-9ca08a931597.jpg"
+  },
+  {
+   "id": "sonic-the-hedgehog-genesis",
+   "title": "刺猬索尼克",
+   "file": "sonic-the-hedgehog-genesis.zip",
+   "sortOrder": 167,
+   "sha256": "37e88fa67799e6fbfa6369fcf9786f73e8df20cd806a7f03474da4970cbae71b",
+   "size": 4194304,
+   "zipSize": 1142693,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104054-71e6a840a28d.webp"
+  },
+  {
+   "id": "beyblade-g-revolution",
+   "title": "战斗陀螺：G革命",
+   "file": "beyblade-g-revolution.zip",
+   "sortOrder": 183,
+   "sha256": "c4a568adc896bace0e25dbff4aa0c1802933c88e3f4a4e825075116c8c4173e5",
+   "size": 4194304,
+   "zipSize": 2064524,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105855-79358ec6e5f0.webp"
+  },
+  {
+   "id": "mega-man-battle-chip-challenge",
+   "title": "洛克人EXE：芯片挑战",
+   "file": "mega-man-battle-chip-challenge.zip",
+   "sortOrder": 188,
+   "sha256": "e38da6e5dcdaf565ec1969ef6cbd95c4a307d87d3c853e23926ff2ce4497feb4",
+   "size": 8388608,
+   "zipSize": 2468011,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110032-a55f218c6075.webp"
+  },
+  {
+   "id": "mega-man-zero",
+   "title": "洛克人Zero",
+   "file": "mega-man-zero.zip",
+   "sortOrder": 189,
+   "sha256": "cf505422d68295fba36136a49a3c9dedb104ab16aa542edaeecbb89efdd57807",
+   "size": 8388608,
+   "zipSize": 3681908,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110043-695ed581364c.webp"
+  },
+  {
+   "id": "mario-party-advance",
+   "title": "马里奥聚会高级版",
+   "file": "mario-party-advance.zip",
+   "sortOrder": 208,
+   "sha256": "9966220a787c51f6c2e57149fd88440881a28344a7e1b024dfd8bc32ce0d343c",
+   "size": 8388608,
+   "zipSize": 6251529,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111318-4ee4e3b1d987.webp"
+  },
+  {
+   "id": "dragon-ball-z-supersonic-warriors",
+   "title": "龙珠Z：舞空斗剧",
+   "file": "dragon-ball-z-supersonic-warriors.zip",
+   "sortOrder": 212,
+   "sha256": "588fd0bb53541a0c0ac49cc4192226988ab307dc3bee3c8328ee1a952d52091c",
+   "size": 16777216,
+   "zipSize": 9148597,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111555-3eee19727da9.webp"
+  },
   {
    "id": "le-gao-xing-qiu-da-zhan-ying-shi-you-xi",
    "title": "乐高星球大战 影视游戏（汉化版）",
