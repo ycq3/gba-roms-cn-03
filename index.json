@@ -1,0 +1,1619 @@
+{
+ "part": 3,
+ "repo": "gba-roms-cn-03",
+ "totalParts": 8,
+ "count": 161,
+ "totalBytes": 916730261,
+ "games": [
+  {
+   "id": "le-gao-xing-qiu-da-zhan-ying-shi-you-xi",
+   "title": "乐高星球大战 影视游戏（汉化版）",
+   "file": "le-gao-xing-qiu-da-zhan-ying-shi-you-xi.zip",
+   "sortOrder": 453,
+   "sha256": "1740e1e9453a986b946a8b3747c49d7e07b4475e274119343221ba820144f302",
+   "size": 16777216,
+   "zipSize": 12832867,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123138-982ec5790bbf.jpg"
+  },
+  {
+   "id": "guai-wu-zhao-huan-shi",
+   "title": "怪物召唤士（汉化版）",
+   "file": "guai-wu-zhao-huan-shi.zip",
+   "sortOrder": 454,
+   "sha256": "dfad196c69428a462ae096c4edc8fa398f0107d695aa5266f111ce61342c69a0",
+   "size": 8388608,
+   "zipSize": 5305322,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123140-4d2a5d100c67.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-ji-guang-shi-25a",
+   "title": "口袋妖怪 极光石2.5A（中文版）",
+   "file": "kou-dai-yao-guai-ji-guang-shi-25a.zip",
+   "sortOrder": 455,
+   "sha256": "e53efe9ffcd7576805d51d2da24b815e976c4a241834c174e01803f119d6e07e",
+   "size": 33554432,
+   "zipSize": 7569572,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123141-14f4b6ac1e36.png"
+  },
+  {
+   "id": "you-xi-wang-jue-dou-guai-shou-3",
+   "title": "游戏王-决斗怪兽3（Cgp简体汉化版）",
+   "file": "you-xi-wang-jue-dou-guai-shou-3.zip",
+   "sortOrder": 456,
+   "sha256": "9cf04246f682da29259f0762f7bbd9e3c5938391968bdf6ddda9ccb52c4d95a9",
+   "size": 16777216,
+   "zipSize": 8387066,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123145-3a7e3a11a824.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-yong-heng-de-guang-ming-zhong",
+   "title": "口袋妖怪 永恒的光明重制版（汉化版）",
+   "file": "kou-dai-yao-guai-yong-heng-de-guang-ming-zhong.zip",
+   "sortOrder": 457,
+   "sha256": "7313e708760f96504b8709fe0b1e5cdd853122660efe5a9578fd85a8cb126658",
+   "size": 33554432,
+   "zipSize": 7298634,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123143-07db12a1a890.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-sheng-huo-si",
+   "title": "口袋妖怪 生或死（中文版）",
+   "file": "kou-dai-yao-guai-sheng-huo-si.zip",
+   "sortOrder": 458,
+   "sha256": "12dcdb2fcc62d48f83c966ece612a75f92d08cb9bba65742873691e6925a97e9",
+   "size": 33554432,
+   "zipSize": 7675766,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123151-7e10305ade31.jpg"
+  },
+  {
+   "id": "you-xi-wang-guai-shou-jue-dou-gx-jue-zhan-wang",
+   "title": "游戏王! 怪兽决斗GX 决战王者（天使简体汉化版）",
+   "file": "you-xi-wang-guai-shou-jue-dou-gx-jue-zhan-wang.zip",
+   "sortOrder": 459,
+   "sha256": "198a4c60b10f9b680d34406fa8cbf6e1a781c49a3644a66110face26887c132f",
+   "size": 33554432,
+   "zipSize": 22773879,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123148-d0b039381ae0.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-hei-an-sheng-qi-1",
+   "title": "口袋妖怪 黑暗升起1（汉化版）",
+   "file": "kou-dai-yao-guai-hei-an-sheng-qi-1.zip",
+   "sortOrder": 460,
+   "sha256": "3a99738da5d6bfdc8d180cdf94efaef5dae975940eca5af31dcf99382ac07147",
+   "size": 33554432,
+   "zipSize": 6916238,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123151-67b337b5363d.png"
+  },
+  {
+   "id": "luo-ke-ren-wang-luo-zhan-dou-6-qi-lin-zhu-xian",
+   "title": "洛克人网络战斗6 麒麟主线（完美汉化版）",
+   "file": "luo-ke-ren-wang-luo-zhan-dou-6-qi-lin-zhu-xian.zip",
+   "sortOrder": 461,
+   "sha256": "b4416a3a938a5491cbf80eb79486b410bc6fe4e15bfc8499c3673d60f53511e9",
+   "size": 16777216,
+   "zipSize": 4718958,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123150-392591440850.jpg"
+  },
+  {
+   "id": "sheng-li-11-ren-shi-jie-zu-qiu",
+   "title": "胜利11人世界足球（简体汉化版）",
+   "file": "sheng-li-11-ren-shi-jie-zu-qiu.zip",
+   "sortOrder": 462,
+   "sha256": "a9a995b52961baf7f6c1381131d39d1bbf2533fcfe4af9b61891fdfa4c63c90c",
+   "size": 8388608,
+   "zipSize": 2861320,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123151-7d10a0b9e61a.png"
+  },
+  {
+   "id": "zhao-huan-zhi-ye-zhu-jian-wu-yu",
+   "title": "召唤之夜 铸剑物语（简体汉化版）",
+   "file": "zhao-huan-zhi-ye-zhu-jian-wu-yu.zip",
+   "sortOrder": 463,
+   "sha256": "cd775efe1c6594c1e46d204ee3c79ad34d8362f91f990d31db6701e1f5770b4d",
+   "size": 10485760,
+   "zipSize": 5911571,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123153-58a09713e62d.jpg"
+  },
+  {
+   "id": "gong-zhu-tong-meng-hack-ban",
+   "title": "公主同盟hack版（中文版）",
+   "file": "gong-zhu-tong-meng-hack-ban.zip",
+   "sortOrder": 464,
+   "sha256": "24c204056845fe0eb25651c3ba7146ae16d29bdb0ddec7a87fd330f296b77657",
+   "size": 33554432,
+   "zipSize": 18037785,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123200-b85f263eb5a5.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-mi-shi-ye-5",
+   "title": "口袋妖怪 迷失夜5（中文版）",
+   "file": "kou-dai-yao-guai-mi-shi-ye-5.zip",
+   "sortOrder": 465,
+   "sha256": "0d284d55d27aa246b1be4f73c9f76890eb3e6cb8039e4cb5894e1780bacaf408",
+   "size": 33554432,
+   "zipSize": 7521768,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123156-b074d48f824c.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-jin-ji-zhi-lv",
+   "title": "口袋妖怪 进击之旅（中文版）",
+   "file": "kou-dai-yao-guai-jin-ji-zhi-lv.zip",
+   "sortOrder": 466,
+   "sha256": "3da421ece0aae27f49713c4c3980f2c5deaf5392d120c1d583cc736eb95230c4",
+   "size": 33554432,
+   "zipSize": 7644780,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123206-7b4b11cff7fa.png"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-zi-xia-jing-ji",
+   "title": "恶魔城 晓月圆舞曲 紫霞竞技长廊2.60 （中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-zi-xia-jing-ji.zip",
+   "sortOrder": 467,
+   "sha256": "123803728628e7989c1fe0d4109de97b24ea9ec119bfa7bff075aa65c126900e",
+   "size": 8388608,
+   "zipSize": 4375554,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123158-3624f1589709.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-xue-zhi-bai-60ex-wu-jin-jie-bai",
+   "title": "口袋妖怪 雪之白6.0EX+无尽洁白（中文版）",
+   "file": "kou-dai-yao-guai-xue-zhi-bai-60ex-wu-jin-jie-bai.zip",
+   "sortOrder": 468,
+   "sha256": "e7522b9ab093f225da2ff1715eb733f73832ff580d332c15ac97b6c19c707bd1",
+   "size": 33554432,
+   "zipSize": 9429575,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123201-8e95aa9f8153.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-yu-ru-yi",
+   "title": "口袋妖怪 玉如意（中文版）",
+   "file": "kou-dai-yao-guai-yu-ru-yi.zip",
+   "sortOrder": 469,
+   "sha256": "5a35c07ad42d4dfe1676ef251dcd1d98afacf76acbc786fa7938864cc151da13",
+   "size": 16777216,
+   "zipSize": 6669123,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123202-49158cd8b269.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-sheng-guang-bai",
+   "title": "口袋妖怪 圣光白（中文版）",
+   "file": "kou-dai-yao-guai-sheng-guang-bai.zip",
+   "sortOrder": 470,
+   "sha256": "9435fcccb5652aa2ced9258915f52424ebc7e96d98bd03cb0a8601222c83ee85",
+   "size": 26214400,
+   "zipSize": 6668600,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123203-9f7a6587cbe4.png"
+  },
+  {
+   "id": "shu-ma-bao-bei-zhan-dou-jing-shen",
+   "title": "数码宝贝 战斗精神（汉化版）",
+   "file": "shu-ma-bao-bei-zhan-dou-jing-shen.zip",
+   "sortOrder": 471,
+   "sha256": "8bd88e9f15ba2eef788dbdb24fb1b6a4fa4ced6fcea1b3b4d78e8f39764a3307",
+   "size": 4194304,
+   "zipSize": 1212513,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123204-1951e75c2db9.jpg"
+  },
+  {
+   "id": "wo-men-de-tai-yang-chao-ji-xiu-fu-chun-zhong-wen",
+   "title": "我们的太阳 超级修复纯中文版（简体中文）",
+   "file": "wo-men-de-tai-yang-chao-ji-xiu-fu-chun-zhong-wen.zip",
+   "sortOrder": 472,
+   "sha256": "c7c9df9c2ff9d01a02480fa6cd32ff890a637f43c7e7d6c81d13fc09d158c7dd",
+   "size": 16777216,
+   "zipSize": 8549435,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123206-35c951d11f04.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-qi-hei-de-mei-ying-35",
+   "title": "口袋妖怪 漆黑的魅影3.5（中文版）",
+   "file": "kou-dai-yao-guai-qi-hei-de-mei-ying-35.zip",
+   "sortOrder": 473,
+   "sha256": "0922d875cd036015f9605d26678c1a2cc19aa6aa3f0661597d8d2ea44c3ca60f",
+   "size": 33554432,
+   "zipSize": 9443350,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-132116-706d12394f61.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-po-sui-shi",
+   "title": "口袋妖怪 破碎石（中文版）",
+   "file": "kou-dai-yao-guai-po-sui-shi.zip",
+   "sortOrder": 474,
+   "sha256": "f5d58eb1403c2f022fa1cd38fc6ac4030c85d7c80f4fbb808d5403a3ec1a3757",
+   "size": 16777216,
+   "zipSize": 7307871,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123210-9219fb4eddd4.jpg"
+  },
+  {
+   "id": "yue-shu-zhi-di-li-wei-ai-la",
+   "title": "约束之地 里维埃拉（简体中文版）",
+   "file": "yue-shu-zhi-di-li-wei-ai-la.zip",
+   "sortOrder": 475,
+   "sha256": "96b655dfa96e020e2c99db4decb30f2bad11c8e2698120afa1810f5b8bb7b3a9",
+   "size": 33554432,
+   "zipSize": 11890593,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123212-c191ff83d5d7.png"
+  },
+  {
+   "id": "chao-ji-huo-qiang-ying-xiong-hack",
+   "title": "超级火枪英雄 hack（汉化版）",
+   "file": "chao-ji-huo-qiang-ying-xiong-hack.zip",
+   "sortOrder": 476,
+   "sha256": "62c6d5fb11c0dca789d1043882b4b1212256cd062f2cf07edeae4304bcd4bff2",
+   "size": 8388608,
+   "zipSize": 5195419,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123214-cc185082ffbe.jpg"
+  },
+  {
+   "id": "luo-ke-ren-wang-luo-zhan-dou-6-feng-huang-zhu",
+   "title": "洛克人网络战斗6 凤凰主线（完美汉化版）",
+   "file": "luo-ke-ren-wang-luo-zhan-dou-6-feng-huang-zhu.zip",
+   "sortOrder": 477,
+   "sha256": "eabe485fd8aa2ee00dafcacbf818fb9c80c2dca77d9dbdf2951ca266d3a78029",
+   "size": 16777216,
+   "zipSize": 4723555,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123214-323933826d3c.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-hong-mei-gui",
+   "title": "口袋妖怪 红玫瑰（汉化版）",
+   "file": "kou-dai-yao-guai-hong-mei-gui.zip",
+   "sortOrder": 478,
+   "sha256": "f3b4107e646aad067f0c22a08fe6710132ab0383004f6430490002ae3559dd83",
+   "size": 8388608,
+   "zipSize": 4802350,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123216-13dc9b71b761.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-yong-heng-zhi-yan-zero-fei-hong",
+   "title": "口袋妖怪 永恒之焱zero 绯红（中文版）",
+   "file": "kou-dai-yao-guai-yong-heng-zhi-yan-zero-fei-hong.zip",
+   "sortOrder": 479,
+   "sha256": "45a2eb6cdc4e9faeb69035603bb8b90e40db9c80154725abcef00624e38f1415",
+   "size": 33554432,
+   "zipSize": 6451101,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123218-3afa54bb3f78.png"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-hua-li-hack",
+   "title": "恶魔城 晓月圆舞曲华丽 Hack（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-hua-li-hack.zip",
+   "sortOrder": 480,
+   "sha256": "837b386da80903178ee5996c3f57f5d9eeee7323f57edad3375daeff3d98e154",
+   "size": 8388608,
+   "zipSize": 4354567,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123218-ae20c0cd88af.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-bai-he-chou-plus",
+   "title": "恶魔城 晓月圆舞曲白河愁Plus（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-bai-he-chou-plus.zip",
+   "sortOrder": 481,
+   "sha256": "7bb3cc46f3777db193498fccf70e6b82e4f3ae7989846559f25d8a15490a1285",
+   "size": 8388608,
+   "zipSize": 5078418,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123219-f9727c1d74ab.jpg"
+  },
+  {
+   "id": "zhen-tan-shen-gong-si-san-lang-bai-ying-de-shao",
+   "title": "侦探神宫寺三郎 - 白影的少女（Cgp简体汉化版）",
+   "file": "zhen-tan-shen-gong-si-san-lang-bai-ying-de-shao.zip",
+   "sortOrder": 482,
+   "sha256": "28526671b436806ae82a9df4e00c2bbfbffffdd1c7e07f4f3018bd4d54d6e159",
+   "size": 8593920,
+   "zipSize": 5576925,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123221-9b08dad4f720.jpg"
+  },
+  {
+   "id": "shi-jie-chuan-shuo-huan-zhuang-mi-gong-3",
+   "title": "世界传说-换装迷宫3（盗版&9c简体汉化版）",
+   "file": "shi-jie-chuan-shuo-huan-zhuang-mi-gong-3.zip",
+   "sortOrder": 483,
+   "sha256": "a0c369a8638d2310ccd23154ec746786356de542b20d7248a421d5c8044e64e1",
+   "size": 16777216,
+   "zipSize": 10343746,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123224-4963cb3b8496.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-dong-fang-ren-xing-ju-182",
+   "title": "口袋妖怪 东方人形剧1.82（半汉化）",
+   "file": "kou-dai-yao-guai-dong-fang-ren-xing-ju-182.zip",
+   "sortOrder": 484,
+   "sha256": "c5eee3e19155d24a651bc065dbe64c3046434be0595f8e2ab0424420c16af7e2",
+   "size": 33554432,
+   "zipSize": 15421002,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123236-a55111fdca43.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-xin-hun-zhi-yu",
+   "title": "口袋妖怪 心魂之羽（中文版）",
+   "file": "kou-dai-yao-guai-xin-hun-zhi-yu.zip",
+   "sortOrder": 485,
+   "sha256": "2839f04ed9c114ab6214d6c0b4fab44cc019444c9b8ad9b02c68a3ca8c98adef",
+   "size": 33554432,
+   "zipSize": 7316324,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123230-9b3525e89fcc.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-yi-meng-zhi-dian-mie-shi-zhang",
+   "title": "口袋妖怪 忆梦之巅灭世章（中文版）",
+   "file": "kou-dai-yao-guai-yi-meng-zhi-dian-mie-shi-zhang.zip",
+   "sortOrder": 486,
+   "sha256": "0400e99c82f2c02cbb3f9fb0b6cc9eadaa34704300ead0646893a9226e52aa82",
+   "size": 33554432,
+   "zipSize": 7574724,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123227-f4a2892d7b1a.jpg"
+  },
+  {
+   "id": "wa-li-ou-xun-bao-ji",
+   "title": "瓦力欧寻宝记（汉化版）",
+   "file": "wa-li-ou-xun-bao-ji.zip",
+   "sortOrder": 487,
+   "sha256": "316d8beeaacb99d39fc0ed70b0cc3c593d85478b409e989813d83307ff2e6ab4",
+   "size": 8388608,
+   "zipSize": 3920274,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123228-d1ca35a6418d.jpg"
+  },
+  {
+   "id": "gong-zhu-tong-meng",
+   "title": "公主同盟（汉化版）",
+   "file": "gong-zhu-tong-meng.zip",
+   "sortOrder": 488,
+   "sha256": "02cf779a685662b735579e9800b60cb0b216ef97e54177941ac36483d2735462",
+   "size": 33554432,
+   "zipSize": 18039576,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123235-dfb69ac8606e.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-shi-kong-de-zhan-ge",
+   "title": "口袋妖怪 时空的战歌（中文版）",
+   "file": "kou-dai-yao-guai-shi-kong-de-zhan-ge.zip",
+   "sortOrder": 489,
+   "sha256": "7a65dd39babd80fe49fb8383f70e68efe4e253cc3718412840e1d37a06e487a0",
+   "size": 33554432,
+   "zipSize": 7353278,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123234-7028efb7bf30.png"
+  },
+  {
+   "id": "zhen-nv-shen-zhuan-sheng-1",
+   "title": "真女神转生1（汉化版）",
+   "file": "zhen-nv-shen-zhuan-sheng-1.zip",
+   "sortOrder": 490,
+   "sha256": "69ac359b44a179734778055df32ed96b8e707ebbf143e0c6cf56be9e763df2a4",
+   "size": 8388608,
+   "zipSize": 4628905,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123236-44747b993824.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-ri-shi-yue-shi",
+   "title": "口袋妖怪 日食月食（中文版）",
+   "file": "kou-dai-yao-guai-ri-shi-yue-shi.zip",
+   "sortOrder": 491,
+   "sha256": "c66e38fa89922f0e834afc7ebc9772bbaf008616f272a64c40d872dbff0e0638",
+   "size": 33554432,
+   "zipSize": 5271273,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123237-310271f14442.png"
+  },
+  {
+   "id": "ming-zhen-tan-ke-nan-li-ming-zhi-bei",
+   "title": "名侦探柯南 黎明之碑（天使简体汉化版）",
+   "file": "ming-zhen-tan-ke-nan-li-ming-zhi-bei.zip",
+   "sortOrder": 492,
+   "sha256": "b9bef71bd2e29722237e0f4823f66ebef15ec46104dc5a59f3833f974e63e3f4",
+   "size": 8388608,
+   "zipSize": 4268711,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123239-6fac121af70a.jpg"
+  },
+  {
+   "id": "shou-hu-ying-xiong-ahack",
+   "title": "守护英雄A hack（汉化版）",
+   "file": "shou-hu-ying-xiong-ahack.zip",
+   "sortOrder": 493,
+   "sha256": "b3c3dadd0d28988cc4a97f03b8bbd0be92bdb0412fa356939cbf0d61375189fc",
+   "size": 8388608,
+   "zipSize": 4626536,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123240-722d12484a30.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-ming-yun-hong-bao-shi-3",
+   "title": "口袋妖怪 命运红宝石3（汉化版）",
+   "file": "kou-dai-yao-guai-ming-yun-hong-bao-shi-3.zip",
+   "sortOrder": 494,
+   "sha256": "d27e707c73324797ff5fe41e4432d80536e53d3f7e371c4953acfaaccdc5f025",
+   "size": 33553704,
+   "zipSize": 6721888,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123241-e13a1d2b46ef.jpg"
+  },
+  {
+   "id": "lie-huo-zhi-yan-hack",
+   "title": "烈火之炎 hack（汉化版）",
+   "file": "lie-huo-zhi-yan-hack.zip",
+   "sortOrder": 495,
+   "sha256": "088389807fbd50047d317ef2a7e0f11212b4c673dcf92faf6d6c36b502f8d6a3",
+   "size": 8388608,
+   "zipSize": 3686572,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123241-9c953d4caf77.jpg"
+  },
+  {
+   "id": "tian-wai-mo-jing-qing-tian-zhi-wai",
+   "title": "天外魔境 青天之外（中文版）",
+   "file": "tian-wai-mo-jing-qing-tian-zhi-wai.zip",
+   "sortOrder": 496,
+   "sha256": "67f678c363533fb4ed176f1ad6914a5738ac69330a86932ea247c3c6d424c56f",
+   "size": 16777216,
+   "zipSize": 9231008,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123244-ca172de53fc7.png"
+  },
+  {
+   "id": "zhan-guo-ge-ming-wai-zhuan",
+   "title": "战国革命外传（简体汉化版）",
+   "file": "zhan-guo-ge-ming-wai-zhuan.zip",
+   "sortOrder": 497,
+   "sha256": "f8eb46e95b7e69c3a913416c2bf871f45c2505d475c22ac4311ce2da3133e56a",
+   "size": 8388608,
+   "zipSize": 2613083,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123246-5eef468e59e0.jpg"
+  },
+  {
+   "id": "jiu-ji-jie-quan-dao",
+   "title": "究级截拳道（Kinglly简体汉化版）",
+   "file": "jiu-ji-jie-quan-dao.zip",
+   "sortOrder": 498,
+   "sha256": "a2d3eadef20e198166f15bd4b6c2bdf91b6b727322d1a8c3ea4ad0e13c391907",
+   "size": 8388608,
+   "zipSize": 3538756,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123245-18b1e72c3eb4.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-a-lu-ka-duo",
+   "title": "恶魔城晓月圆舞曲 阿鲁卡多（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-a-lu-ka-duo.zip",
+   "sortOrder": 499,
+   "sha256": "784149bff94477a2b8e775241ea88e19f502eca0c4106ceb83a112eb64e540bb",
+   "size": 8388608,
+   "zipSize": 4351636,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123245-a09e8f8dfdfd.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-zhi-chuan-shuo",
+   "title": "恶魔城 晓月圆舞曲之传说再临（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-zhi-chuan-shuo.zip",
+   "sortOrder": 500,
+   "sha256": "a6828ed19faa03b6fd3d728f3dbf539250d0c619eba7b163221231abfb9c54ea",
+   "size": 8389632,
+   "zipSize": 4322638,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123247-14006e19f5e1.png"
+  },
+  {
+   "id": "e-mo-cheng-bai-ye-xie-zou-qu-cang-zhen",
+   "title": "恶魔城白夜协奏曲苍真（中文版）",
+   "file": "e-mo-cheng-bai-ye-xie-zou-qu-cang-zhen.zip",
+   "sortOrder": 501,
+   "sha256": "2a9df3cd14b511946d272fe858a0cb801d24b92ead1f1aa5bac3b42e8cf56a6f",
+   "size": 8388920,
+   "zipSize": 6088577,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123253-35d50af1add2.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-mi-shi-ye-1",
+   "title": "口袋妖怪 迷失夜1（中文版）",
+   "file": "kou-dai-yao-guai-mi-shi-ye-1.zip",
+   "sortOrder": 502,
+   "sha256": "a633fdf80a0ff66901a6f1c215e36bfa14f24f020b56c638cbdf9d83e549a8c9",
+   "size": 33554432,
+   "zipSize": 7310262,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123250-be034cfc9a8f.jpg"
+  },
+  {
+   "id": "kuai-da-xuan-feng-one",
+   "title": "快打旋风One（天使繁体汉化版）",
+   "file": "kuai-da-xuan-feng-one.zip",
+   "sortOrder": 503,
+   "sha256": "560467f70827b6a201620220d78808c6228beb882cae86da0dd52be6fa4be5bf",
+   "size": 4194304,
+   "zipSize": 2500383,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123253-f6fe8ddd7ed4.jpg"
+  },
+  {
+   "id": "ha-li-bo-te-a-zi-ka-ban-de-tao-fan",
+   "title": "哈利波特 阿兹卡班的逃犯（汉化版）",
+   "file": "ha-li-bo-te-a-zi-ka-ban-de-tao-fan.zip",
+   "sortOrder": 504,
+   "sha256": "39bb2471266fef058b24605005a1f251524079fc82378224e3535a9d7ba6535b",
+   "size": 16777216,
+   "zipSize": 12610256,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123253-f3b39beb0941.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-dan-zhu-tai",
+   "title": "口袋妖怪弹珠台（TGB&口袋吧简体汉化版）",
+   "file": "kou-dai-yao-guai-dan-zhu-tai.zip",
+   "sortOrder": 505,
+   "sha256": "d9e4e018bc19a1ad7402a5cac2de9deac243b5eef6e83f8ff4db69fa8ec2bd50",
+   "size": 8388608,
+   "zipSize": 2693794,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123254-07e1049020b9.jpg"
+  },
+  {
+   "id": "ren-yu-de-xuan-lv",
+   "title": "人鱼的旋律（千岛&叶子简体汉化版）",
+   "file": "ren-yu-de-xuan-lv.zip",
+   "sortOrder": 506,
+   "sha256": "e481cd18db13c4e604e66547dc86c0619f75d71957d4240ba44cf6bb6cf70881",
+   "size": 17870147,
+   "zipSize": 12025190,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123300-25bcf694862d.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-xue-ying",
+   "title": "口袋妖怪 血影（汉化版）",
+   "file": "kou-dai-yao-guai-xue-ying.zip",
+   "sortOrder": 507,
+   "sha256": "fd3f95272aaea0656eded195f83f6995b0f2393123a34f23ace99fd3a895fa15",
+   "size": 33554432,
+   "zipSize": 7296300,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123259-8bdea4d57ab2.png"
+  },
+  {
+   "id": "mo-fa-mao-xian-hack",
+   "title": "魔法冒险 hack（汉化版）",
+   "file": "mo-fa-mao-xian-hack.zip",
+   "sortOrder": 508,
+   "sha256": "3e9a9858f838c4c02e62245458b800ba935e475320254ed3fccd995ae324928b",
+   "size": 4194304,
+   "zipSize": 1349408,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123259-6c3ba6582082.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-fei-dao-yu-le",
+   "title": "恶魔城晓月圆舞曲飞刀娱乐（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-fei-dao-yu-le.zip",
+   "sortOrder": 509,
+   "sha256": "2dd20ba56159492f4820023e93c3fecad237c8e52ac60ccbcdf199d82654090f",
+   "size": 8388608,
+   "zipSize": 4321970,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123258-c442a011ceaf.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-rd-you-li-wu-si",
+   "title": "恶魔城晓月圆舞曲RD尤里乌斯可进混沌（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-rd-you-li-wu-si.zip",
+   "sortOrder": 510,
+   "sha256": "56d3b32896e4163ed86c8650e4da149e672d95f103f6f7c5b50de33668287622",
+   "size": 8388608,
+   "zipSize": 4322656,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123301-0dda46548767.jpg"
+  },
+  {
+   "id": "huang-jia-qi-shi-tuan-wai-zhuan",
+   "title": "皇家骑士团外传（阿一简体汉化版）",
+   "file": "huang-jia-qi-shi-tuan-wai-zhuan.zip",
+   "sortOrder": 511,
+   "sha256": "8959053abf299404f65ee8247a6831af4ef06cfb893053d7c8b07ebca8147dac",
+   "size": 8388608,
+   "zipSize": 4512654,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123303-71565f476b2d.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-hackv13",
+   "title": "恶魔城晓月圆舞曲  Hack v1.3 （中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-hackv13.zip",
+   "sortOrder": 512,
+   "sha256": "6ddc4ac2d0e5ce0b4522dd256b1589db3287e6a17eda26a659191034f6870e9d",
+   "size": 8388608,
+   "zipSize": 4322771,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123303-a968f8934cb2.jpg"
+  },
+  {
+   "id": "chun-qing-fang-dong-qiao-fang-ke-zhu-fu-zhi",
+   "title": "纯情房东俏房客-祝福之钟声（Cgp&Pgcg简体汉化版）",
+   "file": "chun-qing-fang-dong-qiao-fang-ke-zhu-fu-zhi.zip",
+   "sortOrder": 513,
+   "sha256": "7531d8704297af81ee07b4122ba613464ea05ed4d0514dc50d053bdc9e56f514",
+   "size": 9177344,
+   "zipSize": 6648240,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123308-d5b2d3b797cb.jpg"
+  },
+  {
+   "id": "zhen-nv-shen-zhuan-sheng-2-han-hua-ban",
+   "title": "真女神转生2 汉化版",
+   "file": "zhen-nv-shen-zhuan-sheng-2-han-hua-ban.zip",
+   "sortOrder": 514,
+   "sha256": "8b650f34de6ce8df0abb3b9ebf473b0aabd5014384cd0da899aa336d668db6c1",
+   "size": 8388608,
+   "zipSize": 5641196,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123307-7d4156b8607a.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-huang-wu-de-shi-jie",
+   "title": "口袋妖怪 荒芜的世界（中文版）",
+   "file": "kou-dai-yao-guai-huang-wu-de-shi-jie.zip",
+   "sortOrder": 515,
+   "sha256": "3fefb3682351f82193d2da2377a72e178c112f5227a2e713a32438c546a481ce",
+   "size": 33554432,
+   "zipSize": 7285216,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123307-35031ada86da.jpg"
+  },
+  {
+   "id": "wang-qiu-wang-zi-2004-shi-shang-zhi-yin",
+   "title": "网球王子2004 时尚之银（汉化版）",
+   "file": "wang-qiu-wang-zi-2004-shi-shang-zhi-yin.zip",
+   "sortOrder": 516,
+   "sha256": "0768ead6c384c33a59675e5ff981c0fb96a2d1d9f8c80254e09d864af76d9d6a",
+   "size": 33554432,
+   "zipSize": 17283215,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123316-4721159e2e8c.jpg"
+  },
+  {
+   "id": "duo-ka-bang-guai-wu-lie-ren",
+   "title": "多卡邦怪物猎人（汉化版）",
+   "file": "duo-ka-bang-guai-wu-lie-ren.zip",
+   "sortOrder": 517,
+   "sha256": "049bf9df552eb23b205f0c3db8873ec8a580e7e457656a5bd69afa4fe068cce1",
+   "size": 8388608,
+   "zipSize": 3291384,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123310-e38131abc80b.png"
+  },
+  {
+   "id": "chao-ji-jie-ba-fang-kuai-2",
+   "title": "超级街霸方块2（M&S&P简体汉化版）",
+   "file": "chao-ji-jie-ba-fang-kuai-2.zip",
+   "sortOrder": 518,
+   "sha256": "65cb89b4ec6399e90e611b9cd8772069e1e285ebb7e09ef681c79381b26c6be5",
+   "size": 8388608,
+   "zipSize": 4439589,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123311-5f94cf0c16ce.jpg"
+  },
+  {
+   "id": "shu-du",
+   "title": "数独（Dna&Pgcg简体汉化版）",
+   "file": "shu-du.zip",
+   "sortOrder": 519,
+   "sha256": "92f843eb3eeeb2206813b9184b64b95bed843c579ffe5435ecbd86c7febe901e",
+   "size": 4194304,
+   "zipSize": 976677,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123311-4504c9adc9dc.jpg"
+  },
+  {
+   "id": "mei-mei-gong-zhu",
+   "title": "妹妹公主（简体汉化版）",
+   "file": "mei-mei-gong-zhu.zip",
+   "sortOrder": 520,
+   "sha256": "40440c902fda941abccee97daa4a6d5d6421be14d64eb7d4c6dec643576083f4",
+   "size": 8388608,
+   "zipSize": 5705373,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123313-356553478260.jpg"
+  },
+  {
+   "id": "e-mo-cheng-jue-shi-shen-qi-da-zhong-v342",
+   "title": "恶魔城绝世神器大众V3.4.2（中文版）",
+   "file": "e-mo-cheng-jue-shi-shen-qi-da-zhong-v342.zip",
+   "sortOrder": 521,
+   "sha256": "62a0d7601894f1d34ccbbcbe9154c8ce38936375537830477d7523e8784c1798",
+   "size": 8465696,
+   "zipSize": 4372098,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123314-efb2f81fef33.jpg"
+  },
+  {
+   "id": "ha-li-bo-te-yu-xiao-shi-de-mi-shi",
+   "title": "哈利波特与消失的密室（施珂昱简体汉化版）",
+   "file": "ha-li-bo-te-yu-xiao-shi-de-mi-shi.zip",
+   "sortOrder": 522,
+   "sha256": "268d142673cc084726dcc4fa28c22451eeb539ac6d0c2f64a31d79297f3e7fc4",
+   "size": 8388608,
+   "zipSize": 3928262,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123314-53d40972b639.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-xue-zhi-bai-60ex",
+   "title": "口袋妖怪 雪之白6.0EX+（中文版）",
+   "file": "kou-dai-yao-guai-xue-zhi-bai-60ex.zip",
+   "sortOrder": 523,
+   "sha256": "194e2b5bb20286500d0310672863203a3c9ae8584d81f4992118031db62abc9b",
+   "size": 33554432,
+   "zipSize": 9429323,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123318-e73f8a27d797.jpg"
+  },
+  {
+   "id": "mo-ni-da-lou-sp",
+   "title": "模拟大楼SP（天空联盟简体汉化版）",
+   "file": "mo-ni-da-lou-sp.zip",
+   "sortOrder": 524,
+   "sha256": "cce70268d4767a9b7d93558fbcc0158411e0057eeec3338a13df44f2e43eafeb",
+   "size": 8388608,
+   "zipSize": 3486789,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123318-2aa11cf6b732.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xin-yue-15",
+   "title": "恶魔城 新月1.5（汉化版）",
+   "file": "e-mo-cheng-xin-yue-15.zip",
+   "sortOrder": 525,
+   "sha256": "3ac9af6127cb00fcc7aa142261d2478167dc460067d25a76b7512545b754ca73",
+   "size": 8388608,
+   "zipSize": 4333680,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123319-ee24d4cf38f1.jpg"
+  },
+  {
+   "id": "ji-qi-ren-da-zhan-ahack",
+   "title": "机器人大战A Hack（汉化版）",
+   "file": "ji-qi-ren-da-zhan-ahack.zip",
+   "sortOrder": 526,
+   "sha256": "00322ab27403f1779736df6ed6e082f0731af1a92e7873db01fd02a855c5758e",
+   "size": 8388608,
+   "zipSize": 4308769,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-132117-c9564f383651.jpg"
+  },
+  {
+   "id": "tao-jin-zhe",
+   "title": "淘金者（TGB简体汉化版）",
+   "file": "tao-jin-zhe.zip",
+   "sortOrder": 527,
+   "sha256": "5026823af13f5e5eed2e407a67916c5c23d63b070b0f4143d87ce2fd2512808e",
+   "size": 4194304,
+   "zipSize": 1009680,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123320-cbe44906360f.jpg"
+  },
+  {
+   "id": "gu-mu-li-ying-yu-yan",
+   "title": "古墓丽影-预言（施珂昱简体汉化版）",
+   "file": "gu-mu-li-ying-yu-yan.zip",
+   "sortOrder": 528,
+   "sha256": "88a49ad30ed63636987093847cce2a84f28425b41dc5f48a2dac202dac354e77",
+   "size": 8388608,
+   "zipSize": 4531874,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123321-a7968bf823a6.jpg"
+  },
+  {
+   "id": "wu-zhi-ren-shan-guang",
+   "title": "舞之刃 闪光（汉化版）",
+   "file": "wu-zhi-ren-shan-guang.zip",
+   "sortOrder": 529,
+   "sha256": "27fa82cbf207c61700701945277a04e6c35a2fab056c0932e313a09151c34e6e",
+   "size": 8400392,
+   "zipSize": 3088803,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123323-49befc8901eb.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-zui-qiang-jin-hua-20",
+   "title": "口袋妖怪 最强进化2.0（中文版）",
+   "file": "kou-dai-yao-guai-zui-qiang-jin-hua-20.zip",
+   "sortOrder": 530,
+   "sha256": "07f5aa16e5cfefca3d978e5824f87f75aa15128b572f6dc2e0a671abf221de53",
+   "size": 33554432,
+   "zipSize": 7569131,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123323-468df059129d.png"
+  },
+  {
+   "id": "yuan-su-da-zhan",
+   "title": "元素大战（汉化版）",
+   "file": "yuan-su-da-zhan.zip",
+   "sortOrder": 531,
+   "sha256": "868e18c4ff85d0d4b0256d83f6daf0d236301b407b0deb3dd1024f3ac722f4b9",
+   "size": 4194304,
+   "zipSize": 1349303,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123324-2cf1b4d84b4d.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-ye-zhi-ji-ling-ge",
+   "title": "口袋妖怪夜之祭灵歌（中文版）",
+   "file": "kou-dai-yao-guai-ye-zhi-ji-ling-ge.zip",
+   "sortOrder": 532,
+   "sha256": "f827ba18e7b45b8b67f2bc0e48472a8897c4611bdabfd1e5fd94411d76746966",
+   "size": 33554432,
+   "zipSize": 7336562,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123326-41426b6f2ef7.png"
+  },
+  {
+   "id": "gang-zhi-lian-jin-shu-shi-mi-zou-zhi-lun-wu-qu",
+   "title": "钢之炼金术士-迷走之轮舞曲（Yq123147159简体汉化版）",
+   "file": "gang-zhi-lian-jin-shu-shi-mi-zou-zhi-lun-wu-qu.zip",
+   "sortOrder": 533,
+   "sha256": "f610f09174d14660f21478c8727c6617e36fac196bb1c13dc3fc0dcfa64c5740",
+   "size": 8388608,
+   "zipSize": 3814074,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123326-f628caa849e6.jpg"
+  },
+  {
+   "id": "ji-zhan-dhack",
+   "title": "机战D hack（繁体汉化）",
+   "file": "ji-zhan-dhack.zip",
+   "sortOrder": 534,
+   "sha256": "96c2c6c2bc66e8271a0e2dd8167eebcdc4538b7b45bec763a79784297699b409",
+   "size": 8749056,
+   "zipSize": 5494219,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123327-4f0ccaf6d5aa.jpg"
+  },
+  {
+   "id": "chao-ji-ma-li-ou-chao-ji-ma-li-ou-2",
+   "title": "超级马力欧/超级马力欧2（汉化版）",
+   "file": "chao-ji-ma-li-ou-chao-ji-ma-li-ou-2.zip",
+   "sortOrder": 535,
+   "sha256": "a39d80233a5a5a2ee69116f6c1739c2d7ad5a68a362b0f99b9b4eb0b1ad2363a",
+   "size": 4194304,
+   "zipSize": 2171790,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123329-2d6c807e127e.jpg"
+  },
+  {
+   "id": "zhu-luo-ji-gong-yuan-3-shi-luo-de-yi-chuan-ji",
+   "title": "侏罗纪公园3 失落的遗传基因（繁体中文版）",
+   "file": "zhu-luo-ji-gong-yuan-3-shi-luo-de-yi-chuan-ji.zip",
+   "sortOrder": 536,
+   "sha256": "a79566f6f15c2cd66df1788dbf1322bb75a789e7239cf31858b070e770847e59",
+   "size": 8388608,
+   "zipSize": 3632345,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123329-f9205b9f8367.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-mi-shi-ye-6",
+   "title": "口袋妖怪 迷失夜6（中文版）",
+   "file": "kou-dai-yao-guai-mi-shi-ye-6.zip",
+   "sortOrder": 537,
+   "sha256": "650e08d67baa9ad0cc24995c6671f3b1ac5d8d4c24d3f8840ed2642e13b4b762",
+   "size": 33554432,
+   "zipSize": 7265105,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123330-56455b2bc3b8.jpg"
+  },
+  {
+   "id": "tie-bi-a-tong-mu-yuan-zi-zhi-xin-de-mi-mi",
+   "title": "铁臂阿童木-原子之心的秘密（Sakura0s简体汉化版）",
+   "file": "tie-bi-a-tong-mu-yuan-zi-zhi-xin-de-mi-mi.zip",
+   "sortOrder": 538,
+   "sha256": "844e77c21c53a6e3276bf008a9e9f869aa3061baf37ace2185f807443a93ff8e",
+   "size": 8287751,
+   "zipSize": 4797504,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123332-f0b9faec1c65.jpg"
+  },
+  {
+   "id": "wu-qi-chuan-shuo-bei-feng-yin-de-shi-ge",
+   "title": "武器传说~被封印的诗歌~（完全汉化版）",
+   "file": "wu-qi-chuan-shuo-bei-feng-yin-de-shi-ge.zip",
+   "sortOrder": 539,
+   "sha256": "7c94b73ff7c31c34f8f647cdf9580c0f10887c231ddd2f2518087561794d4c5b",
+   "size": 8388608,
+   "zipSize": 2887125,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123332-a8a3cd8f59d5.jpg"
+  },
+  {
+   "id": "guai-wu-shou-hu-zhe",
+   "title": "怪物守护者（Pgcg简体汉化版）",
+   "file": "guai-wu-shou-hu-zhe.zip",
+   "sortOrder": 540,
+   "sha256": "166762a38bc8984b7f7a4b34c224b77e37a6288ca2f7a96bcd0e902c14072494",
+   "size": 8388608,
+   "zipSize": 3062571,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123332-346b598c7fa3.jpg"
+  },
+  {
+   "id": "tui-xiang-zi",
+   "title": "推箱子（中文版）",
+   "file": "tui-xiang-zi.zip",
+   "sortOrder": 541,
+   "sha256": "568c75be42b4f40ede45458896aeb5b5b35358559ade3ab9c234625a1c4604de",
+   "size": 3359608,
+   "zipSize": 1782873,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123333-7986e2f8c654.png"
+  },
+  {
+   "id": "bao-zhuan-tuo-luo-2002-qing-long-zhi-zhang-xiao",
+   "title": "爆转陀螺2002 青龙之章小龙篇（汉化版）",
+   "file": "bao-zhuan-tuo-luo-2002-qing-long-zhi-zhang-xiao.zip",
+   "sortOrder": 542,
+   "sha256": "47cb40f642a7e5cf151d8917be44ce4093b26f25e7cbf229e74fd7c2d8998f1e",
+   "size": 8388608,
+   "zipSize": 4919525,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123337-6f767ac38dc5.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-kou-sai-da-zhan",
+   "title": "口袋妖怪 口赛大战（中文版）",
+   "file": "kou-dai-yao-guai-kou-sai-da-zhan.zip",
+   "sortOrder": 543,
+   "sha256": "095d620f103bb89a454007f39ad77498d91ca43dffde57c004d8ac10076ecfc3",
+   "size": 16777216,
+   "zipSize": 7246266,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123338-a24f8b1c95df.png"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-sang-xin-bing",
+   "title": "恶魔城 晓月圆舞曲丧心病狂版（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-sang-xin-bing.zip",
+   "sortOrder": 544,
+   "sha256": "472f68b27160387b987257bb015dffd154c0e18f65c2fa30cf4a4aa2ab713ec4",
+   "size": 8388608,
+   "zipSize": 4322900,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123338-cc6b31158b8f.jpg"
+  },
+  {
+   "id": "xin-wo-men-de-tai-yang",
+   "title": "新我们的太阳（完全版汉化版）",
+   "file": "xin-wo-men-de-tai-yang.zip",
+   "sortOrder": 545,
+   "sha256": "9b1ca6a6007c3278dd265d42a3a91ed1380fda155b6692958fae66f9c9b9d3aa",
+   "size": 16777216,
+   "zipSize": 8296417,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123338-e2af62874d29.jpg"
+  },
+  {
+   "id": "te-lu-ni-ke-da-mao-xian-a3-zhi-bu-ke-si-yi-de-mi",
+   "title": "特鲁尼克大冒险A3之不可思议的迷宫（汉化版）",
+   "file": "te-lu-ni-ke-da-mao-xian-a3-zhi-bu-ke-si-yi-de-mi.zip",
+   "sortOrder": 546,
+   "sha256": "8a4d399258021e2957cd0f794747f64df81772052f8a5e816f938bdf131fa0ae",
+   "size": 16777216,
+   "zipSize": 7708724,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123341-7591e644100f.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-fu-gu-hack",
+   "title": "恶魔城 晓月圆舞曲复古 Hack（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-fu-gu-hack.zip",
+   "sortOrder": 547,
+   "sha256": "56e8e32d9b985836d076146dc3a6130c113e890f8cf4729c5d7f56547b47c13c",
+   "size": 8388608,
+   "zipSize": 4322851,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123342-ce4f1b31e408.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-hack",
+   "title": "恶魔城 晓月圆舞曲 Hack（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-hack.zip",
+   "sortOrder": 548,
+   "sha256": "41f4dcb296d18ac5b363e2ca6fe020194790d19f5fc55fa85fd9dfabe86e8f60",
+   "size": 8388608,
+   "zipSize": 4352065,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123342-88dac8d28de9.jpg"
+  },
+  {
+   "id": "007-mo-ri-wei-ji",
+   "title": "007 末日危机（D商中文版）",
+   "file": "007-mo-ri-wei-ji.zip",
+   "sortOrder": 549,
+   "sha256": "eca6a4775df6dc8b1a3616c5a917b74a5033dd46154ad6a89a7c7da694af62db",
+   "size": 33554432,
+   "zipSize": 18630664,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123346-b177708ffc75.jpg"
+  },
+  {
+   "id": "da-zhan-lve",
+   "title": "大战略（飞越无尽暗空简体汉化版）",
+   "file": "da-zhan-lve.zip",
+   "sortOrder": 550,
+   "sha256": "ce67ea8b9f8acad6c0b6fed7967efddc4bc4910e041f1bbb0bebb65568aca0b3",
+   "size": 8388608,
+   "zipSize": 3955744,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123345-c9137e56f377.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-wan-ju-ban",
+   "title": "恶魔城晓月圆舞曲玩具版HackV2.0（中文）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-wan-ju-ban.zip",
+   "sortOrder": 551,
+   "sha256": "47aaf1ea5d7682d0b3f26f78f5ca202c27a8ce7671ae78678d989c8239c3e14a",
+   "size": 8388608,
+   "zipSize": 4322407,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123346-4df04cb8f721.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-mi-shi-ye-2",
+   "title": "口袋妖怪 迷失夜2（中文版）",
+   "file": "kou-dai-yao-guai-mi-shi-ye-2.zip",
+   "sortOrder": 552,
+   "sha256": "c48d333b8f674e0be05cfb23b325a66191208a7d86eb42ef4251190e18fed2f5",
+   "size": 33554432,
+   "zipSize": 7311146,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123346-42397bdd74ae.jpg"
+  },
+  {
+   "id": "xin-zhang-yi-wen-lu",
+   "title": "信长异闻录（汉化版）",
+   "file": "xin-zhang-yi-wen-lu.zip",
+   "sortOrder": 553,
+   "sha256": "c7f1507c842b3a1b84f750bf2336056776a5b7c66c5718a3b49294f7f44c53f0",
+   "size": 8388608,
+   "zipSize": 3144270,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123348-70ec7cd419ff.png"
+  },
+  {
+   "id": "hai-zei-wang-hai-zei-bang-qiu",
+   "title": "海贼王-海贼棒球（Cgp简体汉化版）",
+   "file": "hai-zei-wang-hai-zei-bang-qiu.zip",
+   "sortOrder": 554,
+   "sha256": "64b9804f2c501f4aa46aebe3d8a88a7c8270ee2a557b6bb2c63e418498f27143",
+   "size": 8388608,
+   "zipSize": 2679982,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123349-4440619498c0.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-zui-qiang-jin-hua-v25",
+   "title": "口袋妖怪最强进化V2.5（中文版）",
+   "file": "kou-dai-yao-guai-zui-qiang-jin-hua-v25.zip",
+   "sortOrder": 555,
+   "sha256": "4acba97f89e1eb62144047e4b6ea2c160239ad2da2d76cdfb40d94aa26e40df5",
+   "size": 33554432,
+   "zipSize": 7674294,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123351-9dadbd675228.jpg"
+  },
+  {
+   "id": "huan-zhuang-mi-gong-shi-jing-ling-ban",
+   "title": "换装迷宫 时晶灵版（中文版）",
+   "file": "huan-zhuang-mi-gong-shi-jing-ling-ban.zip",
+   "sortOrder": 556,
+   "sha256": "00cc90446abb25aecc95a826dcad0f30e4202e3030332c9727944e825789fd90",
+   "size": 9474352,
+   "zipSize": 5142259,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123352-afc8ab277154.jpg"
+  },
+  {
+   "id": "xie-dai-dian-shou-2",
+   "title": "携带电兽2（汉化版）",
+   "file": "xie-dai-dian-shou-2.zip",
+   "sortOrder": 557,
+   "sha256": "a6337bf47cc4a546f95cd6fd27d5aaeb5b38e7277f0d19b6a382966a1fa9e189",
+   "size": 8388608,
+   "zipSize": 5628735,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123354-14dc861d4a0c.jpg"
+  },
+  {
+   "id": "chao-ren-te-gong-dui",
+   "title": "超人特工队（汉化版）",
+   "file": "chao-ren-te-gong-dui.zip",
+   "sortOrder": 558,
+   "sha256": "cb43a865d4cb807b3bf6837303bd82f5ee8700a2009190aaf0668abfcd0a74dd",
+   "size": 8569088,
+   "zipSize": 5153714,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123354-2a6ee3777ab9.jpg"
+  },
+  {
+   "id": "gui-yan-kuang-dao-jing",
+   "title": "鬼眼狂刀 京（汉化版）",
+   "file": "gui-yan-kuang-dao-jing.zip",
+   "sortOrder": 559,
+   "sha256": "0af3546d5f9f838c6f187d9b89891fe7ff1dfc9ecfcac7668d06671db38e0fe3",
+   "size": 8903856,
+   "zipSize": 7011408,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123400-87db557c182c.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-v36-liu-yi-kuang",
+   "title": "恶魔城晓月圆舞曲v3.6六一狂欢（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-v36-liu-yi-kuang.zip",
+   "sortOrder": 560,
+   "sha256": "4495e389d2f74268629fd7c03ec073a84e56d350e8420e134840a2816e473770",
+   "size": 8738144,
+   "zipSize": 4388798,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-132118-dd25ae109acc.jpg"
+  },
+  {
+   "id": "e-mo-cheng-bai-ye-xie-zou-qu-hack",
+   "title": "恶魔城 白夜协奏曲hack（中文版）",
+   "file": "e-mo-cheng-bai-ye-xie-zou-qu-hack.zip",
+   "sortOrder": 561,
+   "sha256": "27241701f23bf09b09c6390064d50ee39ebb5f4911e464f656e30075c1f3228b",
+   "size": 8388608,
+   "zipSize": 6242387,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123358-0da35254c561.png"
+  },
+  {
+   "id": "te-lu-ni-ke-da-mao-xian-a2-zhi-bu-ke-si-yi-de-mi",
+   "title": "特鲁尼克大冒险A2之不可思议的迷宫（汉化版）",
+   "file": "te-lu-ni-ke-da-mao-xian-a2-zhi-bu-ke-si-yi-de-mi.zip",
+   "sortOrder": 562,
+   "sha256": "02a4c0283e45031994470ca9410125f513dc8a4d869848a204d453891abf3bd6",
+   "size": 8388608,
+   "zipSize": 4073236,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123358-e0478dd0f658.png"
+  },
+  {
+   "id": "kou-dai-yao-guai-xue-zhi-bai-40",
+   "title": "口袋妖怪 雪之白4.0（中文版）",
+   "file": "kou-dai-yao-guai-xue-zhi-bai-40.zip",
+   "sortOrder": 563,
+   "sha256": "ba44e13fafe3157d678c72972237dab942980d6f4e7ffd43cbc9da381e93152c",
+   "size": 33554188,
+   "zipSize": 7924541,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123401-38dffa89b30f.jpg"
+  },
+  {
+   "id": "dong-wu-yuan-zooo",
+   "title": "动物园Zooo（天使&漫游繁体汉化版）",
+   "file": "dong-wu-yuan-zooo.zip",
+   "sortOrder": 564,
+   "sha256": "9c5113be89514d4f02b21047d1d9d1d7c789e46d2f2fc534a7fd10df4c452de0",
+   "size": 4194304,
+   "zipSize": 2621136,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123403-3b24aa3ca1ab.jpg"
+  },
+  {
+   "id": "xie-dai-dian-shou-2-li-liang-ban",
+   "title": "携带电兽2-力量版（Puszta简体汉化版）",
+   "file": "xie-dai-dian-shou-2-li-liang-ban.zip",
+   "sortOrder": 565,
+   "sha256": "6e372c063cd69ccdd7fc85930cf062d92062af09c4e850c09588e3d8241c205e",
+   "size": 8388608,
+   "zipSize": 5624882,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123404-f0952ec3c0dd.png"
+  },
+  {
+   "id": "ct-te-zhong-bu-dui-3",
+   "title": "CT特种部队3（汉化版）",
+   "file": "ct-te-zhong-bu-dui-3.zip",
+   "sortOrder": 566,
+   "sha256": "67d6b1ae6edd5471e08a502525d81a8a841de5036c1634bea52edc3ade05eccf",
+   "size": 8388608,
+   "zipSize": 3800517,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123407-54524d56f6f9.jpg"
+  },
+  {
+   "id": "tai-kong-pin-dao-5-wu-la-la-de-shan-yao-gong-ji",
+   "title": "太空频道5 舞拉拉的闪耀攻击（汉化版）",
+   "file": "tai-kong-pin-dao-5-wu-la-la-de-shan-yao-gong-ji.zip",
+   "sortOrder": 567,
+   "sha256": "7677d0e7f45755f7c3fba4e637750187dd24eefc6c083e6aaff31b8e80934e46",
+   "size": 16777216,
+   "zipSize": 5616729,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123406-97b9d21dcd1e.jpg"
+  },
+  {
+   "id": "zhi-mu-de-fa-ze-shen-qi-zha-lie-neng-li-zhe-ge",
+   "title": "植木的法则-神器炸裂! 能力者格斗（Pgcg繁体汉化版）",
+   "file": "zhi-mu-de-fa-ze-shen-qi-zha-lie-neng-li-zhe-ge.zip",
+   "sortOrder": 568,
+   "sha256": "239b10432700db8181e0162a791f8dbbaa56f5801ead465068b0cdd7d7b50074",
+   "size": 16777216,
+   "zipSize": 3267169,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123407-cb31f02a32b6.jpg"
+  },
+  {
+   "id": "luo-xuan-po-huai-zhe-hong-zhen-zuan-zi",
+   "title": "螺旋破坏者 轰振钻子（中文版）",
+   "file": "luo-xuan-po-huai-zhe-hong-zhen-zuan-zi.zip",
+   "sortOrder": 569,
+   "sha256": "f0d8a40531805a95abd1f7c3457f51661a988a116138c35f27a09d7dd59d4ebc",
+   "size": 8388608,
+   "zipSize": 3068536,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123408-37a84b8ca4b2.png"
+  },
+  {
+   "id": "shi-jie-chuan-shuo-zhao-huan-zhe-zhi-xue-tong",
+   "title": "世界传说 召唤者之血统（汉化版）",
+   "file": "shi-jie-chuan-shuo-zhao-huan-zhe-zhi-xue-tong.zip",
+   "sortOrder": 570,
+   "sha256": "3bed24adf234452734dd8542ed4f2fea78a2b56c3f8ff72cf9222b470b4de67a",
+   "size": 8388608,
+   "zipSize": 5576812,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123410-d41011fb8c7a.jpg"
+  },
+  {
+   "id": "luo-ke-ren-wang-luo-zhan-dou-6-dian-nao-shou",
+   "title": "洛克人网络战斗6 电脑兽凤凰（半汉化版）",
+   "file": "luo-ke-ren-wang-luo-zhan-dou-6-dian-nao-shou.zip",
+   "sortOrder": 571,
+   "sha256": "da3cc08d5f687c489ab285490dcfaf3556d1317753a3c614f99d5752c32bd751",
+   "size": 16777216,
+   "zipSize": 4332974,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123411-e2d5a6f9b414.jpg"
+  },
+  {
+   "id": "rpg-zhi-zao",
+   "title": "RPG制造（林拓简体汉化版）",
+   "file": "rpg-zhi-zao.zip",
+   "sortOrder": 572,
+   "sha256": "bba3e79d85d145159a6900e260468393edc2c070f2d264b900d79256eb162636",
+   "size": 8388608,
+   "zipSize": 3537142,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123412-bb05568b20ce.jpg"
+  },
+  {
+   "id": "luo-ke-ren-wang-lu-zhan-dou-2",
+   "title": "洛克人网路战斗2（繁体汉化版）",
+   "file": "luo-ke-ren-wang-lu-zhan-dou-2.zip",
+   "sortOrder": 573,
+   "sha256": "addb7fe3e9576da708dab7d9fe0ecff1f80af49b77cfffe84315488178843caa",
+   "size": 10150016,
+   "zipSize": 4339119,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123412-df7a5c549d3f.png"
+  },
+  {
+   "id": "dian-ti-da-zuo-zhan",
+   "title": "电梯大作战（天使繁体汉化版）",
+   "file": "dian-ti-da-zuo-zhan.zip",
+   "sortOrder": 574,
+   "sha256": "1d5d7b27511f6aaef94cd0c4ecd829e14e3962969411bbfc3227f3c96eb6b128",
+   "size": 8388608,
+   "zipSize": 1561561,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123413-679fd5eda451.jpg"
+  },
+  {
+   "id": "wo-hu-cang-long",
+   "title": "卧虎藏龙（汉化版）",
+   "file": "wo-hu-cang-long.zip",
+   "sortOrder": 575,
+   "sha256": "56e95a11c8478f60a5396fd276ef1ba4a7bd71db8baf6a2ff6392e3cdaec4cfb",
+   "size": 8388608,
+   "zipSize": 4334888,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123414-f8d61618598a.jpg"
+  },
+  {
+   "id": "kou-dai-yao-guai-yi-meng-zhi-dian",
+   "title": "口袋妖怪 忆梦之颠（中文版）",
+   "file": "kou-dai-yao-guai-yi-meng-zhi-dian.zip",
+   "sortOrder": 576,
+   "sha256": "fc84536f724fe7b74e1cad1e99ba0b391b85b6fb2faff9b48df7ebe5e5bfa182",
+   "size": 33554432,
+   "zipSize": 7573691,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123416-12339433d9c2.png"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-wei-lai-a-lu-ka",
+   "title": "恶魔城晓月圆舞曲未来阿鲁卡多（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-wei-lai-a-lu-ka.zip",
+   "sortOrder": 577,
+   "sha256": "ba966d84e6d2d078866dafce50d566df5fc2e4f71a278aa72a47c4bff8baea4d",
+   "size": 8388608,
+   "zipSize": 4351819,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123419-572c8cb88333.jpg"
+  },
+  {
+   "id": "wang-qiu-wang-zi-tian-cai-shao-nian-xue-yuan",
+   "title": "网球王子 天才少年学院（Pgcg简体汉化版）",
+   "file": "wang-qiu-wang-zi-tian-cai-shao-nian-xue-yuan.zip",
+   "sortOrder": 578,
+   "sha256": "f0d6821779304ef4cf59574784f1cecee6d2fc05838158f4f2c63a484d492404",
+   "size": 8388608,
+   "zipSize": 2798146,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123420-bf7179806554.jpg"
+  },
+  {
+   "id": "feng-zhi-ke-luo-nuo-ya-meng-xiang-di-guo",
+   "title": "风之克罗诺亚 梦想帝国（TGB简体汉化版）",
+   "file": "feng-zhi-ke-luo-nuo-ya-meng-xiang-di-guo.zip",
+   "sortOrder": 579,
+   "sha256": "8c19a8cd654ec70036b484b930ad7cdf5f5c054f4a4ec7f841940dd99f680526",
+   "size": 4194304,
+   "zipSize": 2558017,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123417-a71c6fd97034.jpg"
+  },
+  {
+   "id": "huan-zhuang-mi-gong-boss-hui-xue-ban",
+   "title": "换装迷宫 Boss回血版（中文版)",
+   "file": "huan-zhuang-mi-gong-boss-hui-xue-ban.zip",
+   "sortOrder": 580,
+   "sha256": "3242fce2c994c29a894e4787cfe95f86768e3b0d8685b9713abd7e6848c85ec6",
+   "size": 9442140,
+   "zipSize": 5123283,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123419-943168d80ed8.jpg"
+  },
+  {
+   "id": "lian-jin-shu-shi-ma-li-ai-li-an-si-de-gong-zuo",
+   "title": "炼金术士玛丽&艾莉&安丝的工作室（汉化版）",
+   "file": "lian-jin-shu-shi-ma-li-ai-li-an-si-de-gong-zuo.zip",
+   "sortOrder": 581,
+   "sha256": "901af0cb685441bc2e750a082512994fc8bd5a94d89d766b40718a4193011fc3",
+   "size": 8388608,
+   "zipSize": 3168685,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123420-cf314c3a1b1b.jpg"
+  },
+  {
+   "id": "he-jin-she-ji-zhe",
+   "title": "合金射击者（汉化版）",
+   "file": "he-jin-she-ji-zhe.zip",
+   "sortOrder": 582,
+   "sha256": "fc720ee19056874a43493b2383fca1872774d0742d29879a926ee92e7173a617",
+   "size": 8388608,
+   "zipSize": 3696176,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123422-3e54ba520107.png"
+  },
+  {
+   "id": "you-xi-wang-guai-shou-jue-dou-guo-ji-ban-2",
+   "title": "游戏王! - 怪兽决斗国际版2（天使简体汉化版）",
+   "file": "you-xi-wang-guai-shou-jue-dou-guo-ji-ban-2.zip",
+   "sortOrder": 583,
+   "sha256": "0472e0cac3ffadcdd4f6a8c74e9794e90168cd0a259d2a81ed2a98ca8821fa2e",
+   "size": 16777216,
+   "zipSize": 9400867,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123429-d284de62b138.jpg"
+  },
+  {
+   "id": "dan-mei-meng-xiang-yin-you-mo-shi-lu",
+   "title": "耽美梦想 吟游默示录（汉化版）",
+   "file": "dan-mei-meng-xiang-yin-you-mo-shi-lu.zip",
+   "sortOrder": 584,
+   "sha256": "4cbfcbfea2c28a32cd8d645449009408aabf5311f74f9cb6adee7b11f74bd0d6",
+   "size": 8388608,
+   "zipSize": 5506605,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123424-d67656ae4f51.jpg"
+  },
+  {
+   "id": "zhong-zhuang-qi-shi-shan-guang-ying-xiong-de-dan",
+   "title": "重装骑士 闪光英雄的诞生（简体中文版）",
+   "file": "zhong-zhuang-qi-shi-shan-guang-ying-xiong-de-dan.zip",
+   "sortOrder": 585,
+   "sha256": "8f5aa4cae1c6f5dfa3f7bec0699cbe3ba73fb6639449624286092b728104daa4",
+   "size": 33554432,
+   "zipSize": 14428384,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123428-9b33cc09c5db.png"
+  },
+  {
+   "id": "kou-dai-meng-huan-meng-huan-xun-bao-xing-cun",
+   "title": "口袋梦幻!梦幻寻宝幸存挑战!（掌机王者简体汉化版）",
+   "file": "kou-dai-meng-huan-meng-huan-xun-bao-xing-cun.zip",
+   "sortOrder": 586,
+   "sha256": "96dc264c2ce9af3e2a00673f322c02f7a592e05c85fea02adcb3148b4796dfd1",
+   "size": 8388608,
+   "zipSize": 2690251,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123427-9a6c494a6f86.jpg"
+  },
+  {
+   "id": "ban-zhuo-ka-zu-yi-ge-lan-di-de-fu-chou",
+   "title": "班卓卡祖伊 格兰蒂的复仇（汉化版）",
+   "file": "ban-zhuo-ka-zu-yi-ge-lan-di-de-fu-chou.zip",
+   "sortOrder": 587,
+   "sha256": "44d8cbfb8e09eb660ef4bc37ec570aff6d560a39d0f3f0dcdfca78294e000e8c",
+   "size": 9043968,
+   "zipSize": 4393190,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123428-a8d02886d725.jpg"
+  },
+  {
+   "id": "ke-na-mi-wa-wa-sai-che-hack",
+   "title": "科纳米哇哇赛车 hack（不完全汉化版）",
+   "file": "ke-na-mi-wa-wa-sai-che-hack.zip",
+   "sortOrder": 588,
+   "sha256": "7aeec76e7b306673480d01ad55db4684d7368078a160adab9ffba8cb0be5943f",
+   "size": 4271792,
+   "zipSize": 1775755,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123429-18626525db85.jpg"
+  },
+  {
+   "id": "ji-dao-wu-jian-3",
+   "title": "极道无间3（Flyeyes简体汉化版）",
+   "file": "ji-dao-wu-jian-3.zip",
+   "sortOrder": 589,
+   "sha256": "29655e162f77251abcffe61bea607f83a00e1b00cc0cbcb34988ead204f81f15",
+   "size": 8408064,
+   "zipSize": 3883370,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123430-0131887907b9.jpg"
+  },
+  {
+   "id": "e-mo-cheng-yue-zhi-lun-hui-x",
+   "title": "恶魔城 月之轮回X（中文版）",
+   "file": "e-mo-cheng-yue-zhi-lun-hui-x.zip",
+   "sortOrder": 590,
+   "sha256": "4fc48bac23dc74124707efe1f833e36fd99dfb0df7f7fd903628c83df8d4ca9c",
+   "size": 8388608,
+   "zipSize": 3989997,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123431-4ff5f8ec7ca6.jpg"
+  },
+  {
+   "id": "shou-hu-ying-xiong",
+   "title": "守护英雄（中文版）",
+   "file": "shou-hu-ying-xiong.zip",
+   "sortOrder": 591,
+   "sha256": "ccb126deb9291e510d8784705b07150f2292c8571e13ce9dd9a3a8a3bfdeaa14",
+   "size": 8388608,
+   "zipSize": 4626353,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123433-9d2ad8db4c20.jpg"
+  },
+  {
+   "id": "lu-na-chuan-qi",
+   "title": "露娜传奇（简体汉化版）",
+   "file": "lu-na-chuan-qi.zip",
+   "sortOrder": 592,
+   "sha256": "79286ac988c6e15cca4471dd0053c8f7e907336d301d1f4e57ae3b00c5630457",
+   "size": 8388608,
+   "zipSize": 6509038,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123438-175216d03710.png"
+  },
+  {
+   "id": "gui-tai-lang-zhi-yao-guai-lie-dao-hack",
+   "title": "鬼太郎之妖怪列岛 hack（汉化版）",
+   "file": "gui-tai-lang-zhi-yao-guai-lie-dao-hack.zip",
+   "sortOrder": 593,
+   "sha256": "8923ace60cd1c91af5f3b7e1f50252f94614609aa230c2e512a0dac076b49dd4",
+   "size": 16777216,
+   "zipSize": 4944489,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123434-8223026ec734.jpg"
+  },
+  {
+   "id": "e-mo-cheng-bai-ye-de-xie-zou-qu",
+   "title": "恶魔城 白夜的协奏曲（中文版）",
+   "file": "e-mo-cheng-bai-ye-de-xie-zou-qu.zip",
+   "sortOrder": 594,
+   "sha256": "249af4b45c62b7853d6f3a9473e9ea35c9f59652bacdec6b1554029a3fea87f3",
+   "size": 8388920,
+   "zipSize": 5221058,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123436-3532a6315c23.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-leng-zhi-shi-dian",
+   "title": "恶魔城晓月圆舞曲 冷知识典藏（汉化版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-leng-zhi-shi-dian.zip",
+   "sortOrder": 595,
+   "sha256": "7fa542668666875dc9c8266385fe34786f863884a774a3f79d5ae0036265cd71",
+   "size": 8388608,
+   "zipSize": 4322245,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123437-a1856c2f475e.jpg"
+  },
+  {
+   "id": "cang-shu-tian-tang-a",
+   "title": "仓鼠天堂A（汉化版）",
+   "file": "cang-shu-tian-tang-a.zip",
+   "sortOrder": 596,
+   "sha256": "4bf17663615b2677c4613b8953fc102bfbc100f9f110e54e7ded9a4976dfb916",
+   "size": 8388608,
+   "zipSize": 4535604,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123438-051535386b68.png"
+  },
+  {
+   "id": "qin-lve-zhe",
+   "title": "侵略者（汉化版）",
+   "file": "qin-lve-zhe.zip",
+   "sortOrder": 597,
+   "sha256": "43fe22fff9593639073e14466f0dacade13df87775f3d34924b26f7df55f6b8d",
+   "size": 8394016,
+   "zipSize": 2240450,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123438-bf3a8e6a282b.png"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-jiu-cheng-jian",
+   "title": "恶魔城晓月圆舞曲旧城建筑v2.6（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-jiu-cheng-jian.zip",
+   "sortOrder": 598,
+   "sha256": "a103a58f13ebf6dc40795571da1249d2fa62f0e5faec23e608277ffd0edabb2c",
+   "size": 8388608,
+   "zipSize": 4322786,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123441-4df4ef41e983.jpg"
+  },
+  {
+   "id": "gba-ling-shi-sai-che",
+   "title": "GBA 零式赛车（PGCG汉化版）",
+   "file": "gba-ling-shi-sai-che.zip",
+   "sortOrder": 599,
+   "sha256": "3892fff14f9902c0f9fac974c8ebab95f87e2592eef9e524bd5a7a82dae80bf2",
+   "size": 4209952,
+   "zipSize": 2227611,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123441-4c84774fbd51.jpg"
+  },
+  {
+   "id": "wang-qiu-wang-zi-2003-huo-hong-ban",
+   "title": "网球王子2003火红版（Kiny简体汉化版）",
+   "file": "wang-qiu-wang-zi-2003-huo-hong-ban.zip",
+   "sortOrder": 600,
+   "sha256": "5fb3ae0c672b6fd39a434a34c0b4072b2cf712d4c942a536ea32b97025166dab",
+   "size": 16777216,
+   "zipSize": 8144428,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123449-b75d6f77c566.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-jing-ji-chang",
+   "title": "恶魔城 晓月圆舞曲竞技长廊 Hack v2.57（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-jing-ji-chang.zip",
+   "sortOrder": 601,
+   "sha256": "7a5f5f413c6852299ba277a1a0b9a86393f09e43fb9e940e9ea58f878ed415fb",
+   "size": 8388608,
+   "zipSize": 4374800,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123442-3d31967382fe.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-zi-xia-chang-lang",
+   "title": "恶魔城晓月圆舞曲紫霞长廊 V2.1（中文版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-zi-xia-chang-lang.zip",
+   "sortOrder": 602,
+   "sha256": "33362804e9fa38e4425f91448b472bcd68c560d5e866cd4b06a20fddd0e3a4d8",
+   "size": 8388608,
+   "zipSize": 4364966,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123445-6cbd98f1e16c.jpg"
+  },
+  {
+   "id": "shan-ling-er-ren-zu-di-yu-de-chou-jue",
+   "title": "闪灵二人组 地狱的丑角（汉化版）",
+   "file": "shan-ling-er-ren-zu-di-yu-de-chou-jue.zip",
+   "sortOrder": 603,
+   "sha256": "10b6a4261ab61dd9ec44a2e5e16ea5d5240e8bc0e5f99282e925631a214a2ece",
+   "size": 8388608,
+   "zipSize": 4695459,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123445-0128b45323db.jpg"
+  },
+  {
+   "id": "xing-yu-hui-mie-zhe-hack",
+   "title": "星域毁灭者 hack（汉化版）",
+   "file": "xing-yu-hui-mie-zhe-hack.zip",
+   "sortOrder": 604,
+   "sha256": "a01c8b60aef230229df0582114c171debffd1e05edc963eb7e6d4610205b1c23",
+   "size": 8388608,
+   "zipSize": 4346728,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123446-cf1a130eadeb.jpg"
+  },
+  {
+   "id": "e-mo-cheng-hack-yue-lun-san-rao-chuan-qi-ban",
+   "title": "恶魔城hack：月轮·三饶传奇版（汉化版）",
+   "file": "e-mo-cheng-hack-yue-lun-san-rao-chuan-qi-ban.zip",
+   "sortOrder": 605,
+   "sha256": "944df6ea6f1cbbccd91c9ead8e8ca3344b522986e790788f7936a1a3e72bda4d",
+   "size": 8388608,
+   "zipSize": 4011817,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123449-dee8e386c18d.png"
+  },
+  {
+   "id": "da-dao-wu-you-wei-men-xin-shi-dai-chu-dong",
+   "title": "大盗伍佑卫门新时代出动!（星组简&繁体汉化版）",
+   "file": "da-dao-wu-you-wei-men-xin-shi-dai-chu-dong.zip",
+   "sortOrder": 606,
+   "sha256": "440ebcad98a7db268a3f6f4a86405d150ed354c9d6b3efd369040accad6aed8f",
+   "size": 4203256,
+   "zipSize": 3136342,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123448-1d37ad0e537b.jpg"
+  },
+  {
+   "id": "jian-dan-2960-hao-you-xi-lie-vol3-xing-guang-mo",
+   "title": "简单2960好友系列Vol.3 星光魔法使（汉化版）",
+   "file": "jian-dan-2960-hao-you-xi-lie-vol3-xing-guang-mo.zip",
+   "sortOrder": 607,
+   "sha256": "8ee9c7a9363d58c350a19b5ead16b544ff8e770dbc4d3c33bec67f444cee1ca4",
+   "size": 4194304,
+   "zipSize": 1218289,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123449-ec8ae8815d03.jpg"
+  },
+  {
+   "id": "zheng-xie-huan-xiang-qu-zero",
+   "title": "正邪幻想曲Zero（中文版）",
+   "file": "zheng-xie-huan-xiang-qu-zero.zip",
+   "sortOrder": 608,
+   "sha256": "8e0386fd6581911060288e89a2b8ae25ec93aae095047d6652f1ab6cdd785413",
+   "size": 8388608,
+   "zipSize": 3378081,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123451-1dd170b60055.png"
+  },
+  {
+   "id": "she-ji-ying-xiong-zhuan-2",
+   "title": "射鸡英雄传2（廖永新简体汉化版）",
+   "file": "she-ji-ying-xiong-zhuan-2.zip",
+   "sortOrder": 609,
+   "sha256": "2be5064a8085072c20bceb7031efaa753ca67eb791fba5cc896ae1658cfdadcc",
+   "size": 4194304,
+   "zipSize": 1359136,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123452-0827af6650dc.jpg"
+  },
+  {
+   "id": "e-mo-cheng-xiao-yue-yuan-wu-qu-ge-la-han-mo-shi",
+   "title": "恶魔城晓月圆舞曲格拉罕模式（汉化版）",
+   "file": "e-mo-cheng-xiao-yue-yuan-wu-qu-ge-la-han-mo-shi.zip",
+   "sortOrder": 610,
+   "sha256": "0c46f03fcab5a3cfc716d24622daa3ffab9fdac07cc3a2e5221a2a0e1cb637e1",
+   "size": 8388608,
+   "zipSize": 4310110,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123452-0895e24710af.jpg"
+  },
+  {
+   "id": "zhen-tan-xue-yuan-q-tiao-zhan-zui-qiang-gui-ji",
+   "title": "侦探学院Q 挑战最强诡计（简体汉化版）",
+   "file": "zhen-tan-xue-yuan-q-tiao-zhan-zui-qiang-gui-ji.zip",
+   "sortOrder": 611,
+   "sha256": "94a93a304d1c9e414eab2b7dbf9ff9b60c16802fe78de1a83f60c5be9e877a4f",
+   "size": 16777216,
+   "zipSize": 9241627,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123454-7b84caa651f9.jpg"
+  },
+  {
+   "id": "xie-dai-dian-shou-2-su-du-ban",
+   "title": "携带电兽2 速度版（施珂昱简体汉化版）",
+   "file": "xie-dai-dian-shou-2-su-du-ban.zip",
+   "sortOrder": 612,
+   "sha256": "5183c7d107726fc5fbf9c182136b2a334d5d1594fcb595aa3feb7481b20b4b0f",
+   "size": 8388608,
+   "zipSize": 5629320,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123455-8493249b442d.png"
+  },
+  {
+   "id": "shang-hai",
+   "title": "上海（Pgcg简体汉化版）",
+   "file": "shang-hai.zip",
+   "sortOrder": 613,
+   "sha256": "d6cafdd2c3fad2a18e4550f5bcdc15dfccbd386fdb1ea895fa42fd5130e98271",
+   "size": 4194304,
+   "zipSize": 1406094,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-123455-1f285977fc4d.jpg"
+  }
+ ]
+}
